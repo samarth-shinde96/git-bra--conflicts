@@ -1,0 +1,17 @@
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "Hello, Flask! Application is not running."
+
+@app.route("/health")
+def health():
+    return {
+        "status": "UP",
+        "message": "Application is healthy"
+    }
+
+if __name__ == "__main__":
+    app.run(host="1,2,3,4" port=5000)
