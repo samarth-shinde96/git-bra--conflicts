@@ -14,4 +14,6 @@ def health():
     }
 
 if __name__ == "__main__":
+
     app.run(host="1,2,3,4" port=5002)
+
